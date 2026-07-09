@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Jungle Explorer</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+  <style>
+    body{
+      position:relative;
+      background:#f5fff5;
+      font-family:Arial, sans-serif;
+    }
+
+    .carousel-item{
+      height:240px;
+      color:white;
+      text-align:center;
+      padding-top:85px;
+      font-size:2rem;
+      font-weight:bold;
+    }
+
+    .slide1{
+      background:#2e8b57;
+    }
+
+    .slide2{
+      background:#4682b4;
+    }
+
+    .slide3{
+      background:#5b3a70;
+    }
+
+    .section{
+      padding:60px 20px;
+      min-height:280px;
+    }
+
+    .info-box{
+      background:white;
+      padding:25px;
+      border-radius:10px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    #forest{
+      background:#eef9ee;
+    }
+
+    #waterfall{
+      background:#eef7ff;
+    }
+
+    #wildlife{
+      background:#faf3ff;
+    }
+
+    footer{
+      background:#343a40;
+      color:white;
+      text-align:center;
+      padding:15px;
+    }
+  </style>
+</head>
+
+<body data-spy="scroll" data-target="#jungleMenu" data-offset="60">
+
+<!-- Carousel -->
+<div id="jungleSlider" class="carousel slide" data-ride="carousel">
+
+  <ol class="carousel-indicators">
+    <li data-target="#jungleSlider" data-slide-to="0" class="active"></li>
+    <li data-target="#jungleSlider" data-slide-to="1"></li>
+    <li data-target="#jungleSlider" data-slide-to="2"></li>
+  </ol>
+
+  <div class="carousel-inner">
+
+    <div class="carousel-item active slide1">
+      🌳 Green Forest
+    </div>
+
+    <div class="carousel-item slide2">
+      💧 Hidden Waterfalls
+    </div>
+
+    <div class="carousel-item slide3">
+      🦜 Jungle Wildlife
+    </div>
+
+  </div>
+
+  <a class="carousel-control-prev" href="#jungleSlider" data-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </a>
+
+  <a class="carousel-control-next" href="#jungleSlider" data-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </a>
+
+</div>
+
+<!-- ScrollSpy Navigation -->
+<nav id="jungleMenu" class="navbar navbar-expand-sm navbar-dark bg-success sticky-top">
+
+  <a class="navbar-brand" href="#">🌿 Jungle Explorer</a>
+
+  <ul class="navbar-nav ml-auto">
+    <li class="nav-item">
+      <a class="nav-link" href="#forest">Forest</a>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link" href="#waterfall">Waterfalls</a>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link" href="#wildlife">Wildlife</a>
+    </li>
+  </ul>
+
+</nav>
+
+<div class="container">
+
+  <div id="forest" class="section">
+    <div class="info-box">
+      <h2>🌳 Green Forest</h2>
+      <p>
+        Walk through lush green forests filled with tall trees, colourful flowers,
+        and beautiful birds.
+      </p>
+    </div>
+  </div>
+
+  <div id="waterfall" class="section">
+    <div class="info-box">
+      <h2>💧 Hidden Waterfalls</h2>
+      <p>
+        Discover peaceful waterfalls surrounded by rocks, rivers,
+        and fresh jungle air.
+      </p>
+    </div>
+  </div>
+
+  <div id="wildlife" class="section">
+    <div class="info-box">
+      <h2>🦜 Jungle Wildlife</h2>
+      <p>
+        Meet fascinating animals like parrots, deer, monkeys,
+        butterflies, and wild cats in their natural habitat.
+      </p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Jungle Explorer | Explore Nature Responsibly
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+
+</body>
+</html>
